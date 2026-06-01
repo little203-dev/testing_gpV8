@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#07080b">
+<title>KORU</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<section class="section">
+<div class="label">Hero Cards</div>
+<div class="hero-row">
+<div class="mini-card" data-group="hero" data-index="0" id="hero0">A♠</div>
+<div class="mini-card red" data-group="hero" data-index="1" id="hero1">K♦</div>
+</div>
+</section>
+
+<section class="section">
+<div class="label">Board</div>
+<div class="board-row">
+<div class="mini-card board-card" data-group="board" data-index="0" id="board0">Q♣</div>
+<div class="mini-card board-card red" data-group="board" data-index="1" id="board1">J♥</div>
+<div class="mini-card board-card" data-group="board" data-index="2" id="board2">7♠</div>
+<div class="mini-card board-card empty" data-group="board" data-index="3" id="board3">+</div>
+<div class="mini-card board-card empty" data-group="board" data-index="4" id="board4">+</div>
+</div>
+</section>
+
+<div class="input">
+<div class="label">Stack</div>
+<div class="stepper">
+<button id="stackMinus">−</button>
+<div id="stackVal">25 BB</div>
+<button id="stackPlus">+</button>
+</div>
+</div>
+
+<div class="input">
+<div class="label">Position</div>
+<div class="stepper">
+<button id="posMinus">−</button>
+<div id="posVal">BTN</div>
+<button id="posPlus">+</button>
+</div>
+</div>
+
+<div class="input">
+<div class="label">Pot</div>
+<div class="stepper">
+<button id="potMinus">−</button>
+<div id="potVal">10 BB</div>
+<button id="potPlus">+</button>
+</div>
+</div>
+
+<div class="input">
+<div class="label">To Call</div>
+<div class="stepper">
+<button id="callMinus">−</button>
+<div id="callVal">2 BB</div>
+<button id="callPlus">+</button>
+</div>
+</div>
+
+</div>
+
+<div class="sheet" id="sheet">
+<div class="grab"></div>
+
+<div class="action">CALL</div>
+
+<div class="metrics">
+<div class="pill green">EQ 47%</div>
+<div class="pill">POT 25%</div>
+<div class="pill">+0.82 EV</div>
+<div class="pill">Strong</div>
+</div>
+
+<div class="details">
+<div class="detail"><span>Raw Equity</span><strong>47%</strong></div>
+<div class="detail"><span>Required Equity</span><strong>25%</strong></div>
+<div class="detail"><span>Realized Equity</span><strong>39%</strong></div>
+<div class="detail"><span>Fold Equity</span><strong>31%</strong></div>
+<div class="detail"><span>Range Advantage</span><strong>Hero</strong></div>
+<div class="detail"><span>ICM Pressure</span><strong>Medium</strong></div>
+<div class="detail"><span>Bluff Density</span><strong>Moderate</strong></div>
+<div class="detail"><span>Preferred Line</span><strong>Call → Evaluate Turn</strong></div>
+
+<div class="reason">
+Koru prefers CALL because hero maintains sufficient equity against a wide defending range while preserving tournament maneuverability.
+</div>
+</div>
+</div>
+
+<div class="overlay hidden" id="overlay">
+<div class="picker">
+
+<div class="picker-top">
+<div>
+<div class="tiny">CARD INPUT</div>
+<div class="picker-title" id="pickerTitle">Hero Cards</div>
+</div>
+
+<div class="picker-actions">
+<button class="reset" id="resetBtn">Reset</button>
+<button class="done" id="doneBtn">Done</button>
+</div>
+</div>
+
+<div class="picker-cards" id="pickerCards"></div>
+
+<div class="rank-grid" id="rankGrid"></div>
+
+<div class="suit-row">
+<button class="suit black">♠</button>
+<button class="suit red">♥</button>
+<button class="suit red">♦</button>
+<button class="suit black">♣</button>
+</div>
+
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
